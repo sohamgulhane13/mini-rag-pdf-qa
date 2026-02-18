@@ -1,6 +1,7 @@
+streamlit
 transformers
 sentence-transformers
 faiss-cpu
 pypdf
-streamlit
 torch
+numpy
